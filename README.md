@@ -1,1 +1,1 @@
-# Web3-Connect
+Web3 Wallet Connect
